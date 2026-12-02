@@ -6,7 +6,7 @@
 
 GTA V in the browser
 
-<p align="center"><img src="grand-logo-v2.png" alt="Grand-V logo" width="220"></p>
+<p align="center"><img src="https://github.com/gudeakhil/playgta5v2/blob/main/fiveplay-logo.png" alt="Grand-V logo" width="220"></p>
 
 
 Grand-V is a browser-based port of GTA V built on a reverse-engineered RAGE engine, converted to WebAssembly memory64 with shared-memory workers and WebGPU. The project builds on [rea](https://github.com/morluto/rea).
